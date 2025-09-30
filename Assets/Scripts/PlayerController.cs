@@ -4,7 +4,14 @@ using UnityEngine.InputSystem; // new Input System
 [RequireComponent(typeof(Rigidbody2D))]
 public class PlayerController : MonoBehaviour
 {
+<<<<<<< HEAD
     public float moveSpeed = 5f;
+=======
+    public float moveSpeed = 1f;
+
+    public Rigidbody2D rb;
+    private Animator animator;
+>>>>>>> da2f9f3 (luren_create farmhouse)
     private Vector2 moveInput;
     public Rigidbody2D rb;
     public Animator animator;
